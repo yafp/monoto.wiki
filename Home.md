@@ -21,9 +21,13 @@ Welcome to the monoto wiki!
 
 **downloads**
 * stable: Milestone 1 - The Hello World Thing
+
 > https://github.com/downloads/macfidelity/monoto/monoto_20120707.04_milestone01.zip 
-* testing
+
+* testing: the current source
+
 > https://github.com/macfidelity/monoto.git
+
 
 **developing**
 * [[Getting started for developers]]
