@@ -20,6 +20,8 @@ ADD IMAGE
 * webserver
 * php
 * mysql
+* browser
+* javascript
 
 
 **developing**
