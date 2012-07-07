@@ -20,7 +20,7 @@ Welcome to the monoto wiki!
 * client: browser (firefox prefered - as i only test with this particular one), javascript
 
 **downloads**
-* stable: Milestone 1 - The Hello World Thing
+* stable: [Milestone 01 - the hello world thing](https://github.com/downloads/macfidelity/monoto/monoto_20120707.04_milestone01.zip)
 
 > https://github.com/downloads/macfidelity/monoto/monoto_20120707.04_milestone01.zip 
 
