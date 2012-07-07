@@ -22,7 +22,7 @@ visit index.php in your browser and login
 **Step 07:** 	
 Secure your monoto install
 
-* conf/config.php (only webserver should be allowoed to read this file)
+* conf/config.php (permissions)
 * remove scripts/createUser.php
 * add .htaccess protection to your monoto installation - as it isnt designed for security aspects right now. Sorry.
 
