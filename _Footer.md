@@ -1,1 +1,1 @@
-Feel free to participate ;)
+monoto is open-source - feel free to participate - be it code, bug-reports or just feature requests.
