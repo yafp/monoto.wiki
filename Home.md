@@ -18,7 +18,7 @@ ADD IMAGE
 
 **requirements**
 * server: webserver, php, mysql
-* client: browser, javascript
+* client: browser (firefox prefered - as i only test with this particular one), javascript
 
 
 **developing**
