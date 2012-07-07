@@ -16,3 +16,6 @@ Welcome to the monoto wiki!
 **main interface**
 ADD IMAGE
 
+**requirements**
+* lamp-setup (webserver, php, mysql)
+
