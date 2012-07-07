@@ -19,15 +19,6 @@ Welcome to the monoto wiki!
 * server: webserver, php, mysql
 * client: browser (firefox prefered - as i only test with this particular one), javascript
 
-**downloads**
-* stable: [Milestone 01 - the hello world thing](https://github.com/downloads/macfidelity/monoto/monoto_20120707.04_milestone01.zip)
-
-> https://github.com/downloads/macfidelity/monoto/monoto_20120707.04_milestone01.zip 
-
-* testing: the current source
-
-> https://github.com/macfidelity/monoto.git
-
 
 **developing**
 * [[Getting started for developers]]
