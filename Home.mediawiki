@@ -1,5 +1,0 @@
-Welcome to the monoto wiki!
-
-
-!about
-monoto is an open-source web-based notes-keeper. You can create, edit, rename, delete text-based notes - but the most important function is for sure the search.	The basic workflow is inspired by <a href="http://notational.net/" target="_new">Notational Velocity</a>.
