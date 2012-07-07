@@ -4,7 +4,6 @@ Welcome to the monoto wiki!
 
 **core functions**
 
-* user-defined text notes folder
 * direct fulltext search
 * creating notes
 * editing notes
