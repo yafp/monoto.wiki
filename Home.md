@@ -17,11 +17,13 @@ ADD IMAGE
 
 
 **requirements**
-* webserver
-* php
-* mysql
-* browser
-* javascript
+* server-side
+** webserver
+** php
+** mysql
+* client-side
+** browser
+** javascript
 
 
 **developing**
