@@ -13,7 +13,6 @@ ADD IMAGE
 * editing notes
 * renaming notes
 * deleting notes
-* simple, keyboard focused workflow
 * more [[Functions]]
 
 
