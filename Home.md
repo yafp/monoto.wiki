@@ -17,8 +17,8 @@ ADD IMAGE
 
 
 **requirements**
-* server-side: webserver, php, mysql
-* client-side: browser, javascript
+* server: webserver, php, mysql
+* client: browser, javascript
 
 
 **developing**
