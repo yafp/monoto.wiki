@@ -6,6 +6,8 @@ Welcome to the monoto wiki!
 
 ![main interface - early builds](https://github.com/macfidelity/monoto/blob/master/images/screenshots/screenshots_monoto_main_interface.png)
 
+[[https://github.com/macfidelity/monoto/blob/master/images/screenshots/screenshots_monoto_main_interface.png]]
+
 
 **core functions**
 * direct fulltext search
