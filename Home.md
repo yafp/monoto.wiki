@@ -19,6 +19,9 @@ Welcome to the monoto wiki!
 * server: webserver, php, mysql
 * client: browser (firefox prefered - as i only test with this particular one), javascript
 
+**install/upgrade**
+* [[Install Instructions]]
+* [[Upgrade Instructions]]
 
 **developing**
 * [[Getting started for developers]]
