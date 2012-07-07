@@ -33,7 +33,6 @@ Welcome to the monoto wiki!
 * [[Getting started for developers]]
 
 
-
 **misc**
 
 Still questions? Consider checking the [[FAQ]].
