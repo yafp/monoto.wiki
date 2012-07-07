@@ -24,4 +24,4 @@ ADD IMAGE
 
 
 **developing**
-* [[Getting Started for developers]]
+* [[Getting started for developers]]
