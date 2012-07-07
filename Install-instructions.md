@@ -1,6 +1,5 @@
 **Step 01:**	
-Download the latest monoto version from github
-> Stable: https://github.com/downloads/macfidelity/monoto/monoto_20120707.04_milestone01.zip
+Download the latest monoto version from github (see sidebar)
 
 **Step 02:** 	
 Extract the archive on disk
