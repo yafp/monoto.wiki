@@ -29,4 +29,5 @@ Welcome to the monoto wiki!
 
 **misc**
 * [[Milestone Images]]
+
 Still questions? Consider checking the [[FAQ]].
