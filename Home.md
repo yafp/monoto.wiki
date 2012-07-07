@@ -23,5 +23,5 @@ ADD IMAGE
 * mysql
 
 
-** developing **
+**developing**
 * [[Getting Started for developers]]
