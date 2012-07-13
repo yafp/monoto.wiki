@@ -15,10 +15,11 @@ This page lists all relevant and implemented monoto functions
 * editing notes
 * renaming notes
 * deleting notes
+* fulltext search
 
 **extra**
 * importing text notes
-* exporting mysql dump
+* exporting notes dump
 * update-check
 * admin section with invite function
 
