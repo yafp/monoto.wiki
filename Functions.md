@@ -2,6 +2,7 @@ This page lists all relevant and implemented monoto functions
 
 **core**
 * login/logout system
+* multi-user support
 * basic user profile
 * basic settings page
 * basic info page with stats etc
@@ -19,6 +20,7 @@ This page lists all relevant and implemented monoto functions
 * importing text notes
 * exporting mysql dump
 * update-check
+* admin section with invite function
 
 
 
