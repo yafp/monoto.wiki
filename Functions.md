@@ -1,27 +1,25 @@
 This page lists all relevant and implemented monoto functions
 
 **core**
-* login/logout system
 * multi-user support
-* basic user profile
-* basic settings page
+* basic user profiles
+* basic user settings page
 * basic info page with stats etc
-* activity logging
+* activity logging (via datatables)
 * version information
-
 
 **working with notes**
 * creating notes
 * editing notes
 * renaming notes
 * deleting notes
-* fulltext search
+* fulltext search (via datatables)
 
 **extra**
-* importing text notes
-* exporting notes dump
-* update-check
-* admin section with invite function
+* importing text notes (single or multiple text files)
+* exporting notes dump (tab-separated csv file)
+* update-check (checks for stable and unstable builds)
+* admin section with invite function (creates new user accounts and sends notification mails)
 
 
 
