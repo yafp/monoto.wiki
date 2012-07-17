@@ -1,8 +1,18 @@
+# Version number
+monoto builds always come with a version number. 
+
+Example:
+> 20120717.05 
+
+where
+* 20120717 represents the date (yyyymmdd)
+* 05 represents the build of at that specific date.
+
+# Release types
 There are 2 type of monoto releases
 
 * stable
 * unstable
-
 
 **Stable Releases**
 
