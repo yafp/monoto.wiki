@@ -13,5 +13,6 @@ I guess its always a good idea to check the code yourself ... so start by clonin
 
 ## to do for a new version
 * add your new code
+optional:
 * update version information in conf/config.php
 * update stable & dev update-check infos in vStable.csv & vDev.csv
