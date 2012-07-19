@@ -1,9 +1,9 @@
-01. Why another notes software?
+**01. Why another notes software?**
 
 > Is there really a need for an answer? Check [[about the monoto history]]
 
 
-02. How can i help?
+**02. How can i help?**
 
 > Well i guess the best way to help is actually use it and report back issues or feature requests. I'm open for patches as well.
 
