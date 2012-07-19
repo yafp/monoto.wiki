@@ -7,11 +7,7 @@ I guess its always a good idea to check the code yourself ... so start by clonin
 * html
 * css
 * php
-* javascript
-* * jquery
-* * datatables
-* * cleditor
-* * flot
+* javascript (jquery, datatables, cleditor, flot)
 
 
 ## to do for a new version
