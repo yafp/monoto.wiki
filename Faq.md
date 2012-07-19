@@ -18,5 +18,7 @@ where can i find the install or upgrade instructions?
 
 > The download should contain a doc folder containing all relevant files. The wiki has [install](https://github.com/macfidelity/monoto/wiki/Install-instructions) and [upgrade](https://github.com/macfidelity/monoto/wiki/Upgrade-instructions) instructions as well.
 
+is there some kind of image gallery with screenshots?
 
+> not really - but you'll find a [screenshot of each milestone](https://github.com/macfidelity/monoto/wiki/Milestone-images) in the wiki.
 
