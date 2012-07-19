@@ -19,7 +19,8 @@ This page lists all relevant and implemented monoto functions
 * importing text notes (single or multiple text files)
 * exporting notes dump (tab-separated csv file)
 * update-check (checks for stable and unstable builds)
-* admin section with invite function (creates new user accounts and sends notification mails)
+* admin section with invite function (creates new user accounts and sends notification mails), pie charts etc..
+
 
 
 
