@@ -1,1 +1,1 @@
-Download [milestone 02](https://github.com/downloads/macfidelity/monoto/monoto_20120719.03_milestone02.zip)
+Download **[milestone 02](https://github.com/downloads/macfidelity/monoto/monoto_20120719.03_milestone02.zip)**
