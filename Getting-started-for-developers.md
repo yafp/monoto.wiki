@@ -1,6 +1,6 @@
 ## getting started
 I guess its always a good idea to check the code yourself ... so start by cloning the git repo
-> https://github.com/macfidelity/monoto.git
+> https://github.com/macfidelity/monoto
 
 
 ## used tech
