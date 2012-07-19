@@ -1,3 +1,3 @@
-**Download Milestone 01**
+**Download Milestone 02**
 
-[the hello world thing](https://github.com/downloads/macfidelity/monoto/monoto_20120707.04_milestone01.zip)
+[doing the second step](https://github.com/downloads/macfidelity/monoto/monoto_20120719.03_milestone02.zip)
