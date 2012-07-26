@@ -1,4 +1,7 @@
+![monoto logo](https://github.com/macfidelity/monoto/raw/master/images/icons/monoto_logo.png)
+
 Welcome to the monoto wiki!
+
 
 **monoto** is an open-source web-based notes-keeper. You can create, edit, rename and delete text-based notes - but the most important function is for sure the search.The basic workflow is somehow inspired by [Notational Velocity](http://notational.net/). Wanna know more [[about the monoto history]]? 
 
