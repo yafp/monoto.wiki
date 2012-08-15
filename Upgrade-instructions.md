@@ -1,3 +1,3 @@
-replace all files besides conf/config.php
+Basically you need to replace all files - while you should keep in mind to manually update your config file.
 
-Consider using a mysql backup before you start your upgrade
+Consider doing a mysql backup (entire monoto database) before you start your upgrade.
