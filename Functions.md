@@ -13,13 +13,15 @@ This page lists all relevant and implemented monoto functions
 * editing notes
 * renaming notes
 * deleting notes
+* fullscreen editing support
 * fulltext search (via datatables)
 
 **extra**
 * importing text notes (single or multiple text files)
 * exporting notes dump (tab-separated csv file)
 * update-check (checks for stable and unstable builds)
-* admin section with invite function (creates new user accounts and sends notification mails), pie charts etc..
+* admin section with invite function (creates new user accounts and sends notification mails), pie charts, delete existing user functions etc..
+* logout/session-timeout warning
 
 
 
