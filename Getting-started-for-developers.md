@@ -7,14 +7,11 @@ I guess its always a good idea to check the code yourself ... so start by clonin
 * html
 * css
 * php
-* javascript ([jquery.com](http://jquery.com/), [datatables.net](http://datatables.net/) , [cleditor](https://github.com/cleditor/cleditor), [flot](http://code.google.com/p/flot/))
+* javascript ([jquery.com](http://jquery.com/), [datatables.net](http://datatables.net/) , [ckeditor](http://ckeditor.com/), [flot](http://code.google.com/p/flot/) and some minor additional stuff)
 
 
 
 ## to do for a new version
-* add your new code
-
-optional:
-
-* update version information in conf/config.php
-* update stable & dev update-check infos in vStable.csv & vDev.csv
+* fork the repo
+* do your changes
+* create a merge request
