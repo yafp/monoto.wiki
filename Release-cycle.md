@@ -14,7 +14,7 @@ There are 2 type of monoto releases
 
 **Stable Releases**
 
-Stable releases are project milestones and the latest milestone should be always listed here on in the wiki sidebar. They are supposed to be somehow tested and should just work. There is no fix release plan or anything similar - so please consider checking the defined milestones here at github.
+Stable releases are project milestones and the latest milestone should be always listed here in the download section. They are supposed to be somehow tested and should just work. There is no fix release plan or anything similar - so please consider checking the defined milestones here at github.
 
 **Unstable Releases**
 
