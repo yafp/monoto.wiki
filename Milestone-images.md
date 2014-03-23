@@ -1,4 +1,4 @@
-**Milestone 03** - pimping the workflow (current development version)
+**Milestone 03** - the pimp (current development version)
 
 ![milestone3](https://github.com/macfidelity/monoto/raw/master/images/screenshots/screenshot_current_milestone.png)
 
