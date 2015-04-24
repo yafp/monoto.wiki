@@ -22,8 +22,3 @@
 
 > GPL v3 - http://www.gnu.org/licenses/gpl.html
 
-
-**06. is there some kind of image gallery with screenshots?**
-
-> not really - but you'll find one [screenshot of each milestone](https://github.com/macfidelity/monoto/wiki/Milestone-images) in the wiki.
-
