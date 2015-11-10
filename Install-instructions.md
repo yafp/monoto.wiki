@@ -8,9 +8,7 @@ Extract the archive on disk
 Check conf/config.php and modify it to your needs
 
 **4. Setup the mysql database** 	
-Prepare your mysql server
-* create databases (using the informations from doc/MYSQL_STRUCT.txt)
-
+Prepare your mysql server according to the informations from doc/MYSQL_STRUCT.txt
 
 **5. Upload the files to your webserver** 	
 upload the extracted files to your webserver target url
