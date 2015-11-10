@@ -1,29 +1,28 @@
-**Step 01:**	
-Download the latest monoto version from github (see sidebar)
+**1. Get the current files**	
+Download the latest **monoto** version from **github**
 
-**Step 02:** 	
+**2. Extract the archive** 	
 Extract the archive on disk
 
-**Step 03:** 	
+**3. Adjust monoto config** 	
 Check conf/config.php and modify it to your needs
 
-**Step 04:** 	
+**4. Setup the mysql database** 	
 Prepare your mysql server
 * create databases (using the informations from doc/MYSQL_STRUCT.txt)
-* create at least 1 user account using the following script: scripts/createUser.php (edit the file before you run it)
 
-**Step 05:** 	
+
+**5. Upload the files to your webserver** 	
 upload the extracted files to your webserver target url
 
-**Step 06:** 	
-visit index.php in your browser and login
+**6. Run setup routine** 	
+visit setup.php in your browser and generate your first user with it. This initial user has administrative permissions.
 
-**Step 07:** 	
+**7. Cleanup** 	
 Secure your monoto install
 
 * conf/config.php (permissions)
-* remove scripts/createUser.php
-* add .htaccess protection to your monoto installation - as it isnt designed for security aspects right now. Sorry.
+* remove setup.php
 
 
 Enjoy!
