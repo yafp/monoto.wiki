@@ -27,10 +27,9 @@ Welcome to the monoto wiki!
 * [[Install Instructions]]
 * [[Upgrade Instructions]]
 
-**releases**
-* [[release cycle]]
 
 **developing**
+* [[releases]]
 * [[Getting started for developers]]
 
 
