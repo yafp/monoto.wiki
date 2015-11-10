@@ -1,9 +1,11 @@
 ## getting started
-I guess its always a good idea to check the code yourself ... so start by cloning the git repo
-> https://github.com/macfidelity/monoto
+
+I guess its always a good idea to check the code yourself, so start by cloning the git repo
+> https://github.com/yafp/monoto
 
 
 ## used tech
+
 * html
 * css
 * php
