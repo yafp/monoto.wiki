@@ -10,12 +10,12 @@
 
 **03. monoto is missing function X - what do do?**
 
-> Please check if there is already an issue reported in the tracker. If not - consider creating one. You'll need an github account for that - at least i think so. Or just send me your patch. A getting started guide for developers can be found [here](https://github.com/macfidelity/monoto/wiki/Getting-started-for-developers).
+> Please check if there is already an issue reported in the tracker. If not - consider creating one. A getting started guide for developers can be found [here](https://github.com/yafp/monoto/wiki/Getting-started-for-developers).
 
 
 **04. where can i find the install or upgrade instructions?**
 
-> The download should contain a doc folder containing all relevant files. The wiki has [install](https://github.com/macfidelity/monoto/wiki/Install-instructions) and [upgrade](https://github.com/macfidelity/monoto/wiki/Upgrade-instructions) instructions as well.
+> The download should contain a doc folder containing all relevant files. The wiki has [install](https://github.com/yafp/monoto/wiki/Install-instructions) and [upgrade](https://github.com/yafp/monoto/wiki/Upgrade-instructions) instructions as well.
 
 
 **05. what license is monoto using?**
