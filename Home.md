@@ -34,5 +34,4 @@ Welcome to the monoto wiki!
 
 
 **misc**
-* [monoto project page](http://macfidelity.github.com/monoto/)
 * Still questions? Consider checking the [[FAQ]].
