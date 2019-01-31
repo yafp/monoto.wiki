@@ -8,12 +8,13 @@ I guess its always a good idea to check the code yourself, so start by cloning t
 
 * html
 * css
-* php
 * javascript ([jquery.com](http://jquery.com/), [datatables.net](http://datatables.net/) , [ckeditor](http://ckeditor.com/) and some minor additional stuff)
+* php
 
 
 
-## to do for a new version
+## contributing
+Please check [](https://github.com/yafp/monoto/blob/master/doc/CONTRIBUTING.md). In short:
 * fork the repo
 * do your changes
 * create a merge request
