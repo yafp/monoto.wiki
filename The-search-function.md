@@ -13,8 +13,7 @@ If you enter the following in the search field
 
 `foo bar`
 
-monoto will find all notes which do contain 
-**foo** and **bar** somewhere in the note title or note content
+monoto will find all notes which do contain **foo** and **bar** somewhere in the note title or note content
 
 ## Searching for strings which contain spaces
 If you enter the following in the search field
