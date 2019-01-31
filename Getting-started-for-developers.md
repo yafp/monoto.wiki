@@ -9,7 +9,7 @@ I guess its always a good idea to check the code yourself, so start by cloning t
 * html
 * css
 * php
-* javascript ([jquery.com](http://jquery.com/), [datatables.net](http://datatables.net/) , [ckeditor](http://ckeditor.com/), [flot](http://code.google.com/p/flot/) and some minor additional stuff)
+* javascript ([jquery.com](http://jquery.com/), [datatables.net](http://datatables.net/) , [ckeditor](http://ckeditor.com/) and some minor additional stuff)
 
 
 
