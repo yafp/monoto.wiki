@@ -1,6 +1,7 @@
 ## getting started
 
-I guess its always a good idea to check the code yourself, so start by cloning the git repo
+It is a good idea to check the code yourself, so start by cloning the git repo
+
 > https://github.com/yafp/monoto
 
 
@@ -14,7 +15,9 @@ I guess its always a good idea to check the code yourself, so start by cloning t
 
 
 ## contributing
-Please check [](https://github.com/yafp/monoto/blob/master/doc/CONTRIBUTING.md). In short:
-* fork the repo
+Please check [docs/CONTRIBUTING.md](https://github.com/yafp/monoto/blob/master/docs/CONTRIBUTING.md). 
+
+In short:
+* fork the repository
 * do your changes
-* create a merge request
+* create a pull request
