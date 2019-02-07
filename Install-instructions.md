@@ -1,1 +1,1 @@
-Please check [doc/INSTALL.md](https://github.com/yafp/monoto/blob/master/doc/INSTALL.md)
+Please check [docs/INSTALL.md](https://github.com/yafp/monoto/blob/master/docs/INSTALL.md)
