@@ -21,7 +21,7 @@ Welcome to the monoto wiki!
 
 **requirements**
 * server: webserver, php, mysql
-* client: browser (firefox prefered - as i only test with this particular one), javascript
+* client: browser, javascript
 
 **install/upgrade**
 * [[Install Instructions]]
@@ -29,7 +29,6 @@ Welcome to the monoto wiki!
 
 
 **developing**
-* [[releases]]
 * [[Getting started for developers]]
 
 
