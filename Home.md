@@ -1,4 +1,4 @@
-![monoto logo](https://github.com/macfidelity/monoto/raw/master/images/icons/monoto_logo_black.png)
+![monoto logo](https://github.com/macfidelity/monoto/raw/master/images/logo/icons/monoto_logo_black.png)
 
 Welcome to the monoto wiki!
 
