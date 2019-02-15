@@ -5,9 +5,14 @@
 # Milestone 2
 ![main interface](https://github.com/macfidelity/monoto/raw/master/images/screenshots/screenshot_milestone_02.png)
 
-# Milestone 3.0
+# Milestone 3
+## 3.0
 ![main interface](https://github.com/macfidelity/monoto/raw/master/images/screenshots/screenshot_milestone_03.0.png)
+
+## 3.1
 ![main interface](https://github.com/macfidelity/monoto/raw/master/images/screenshots/screenshot_milestone_03.1.png)
+
+## 3.2
 ![main interface](https://github.com/macfidelity/monoto/raw/master/images/screenshots/screenshot_milestone_03.2.png)
 
 # Milestone 4
