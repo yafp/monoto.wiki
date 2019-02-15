@@ -1,3 +1,4 @@
+This page shows how the UI changed over the years
 
 # Milestone 1
 ![main interface](https://github.com/macfidelity/monoto/raw/master/images/screenshots/screenshot_milestone_01.png)
