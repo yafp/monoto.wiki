@@ -29,7 +29,7 @@ Welcome to the monoto wiki!
 
 
 **developing**
-* [[Getting started for developers]]
+* [[Development]]
 
 
 **misc**
