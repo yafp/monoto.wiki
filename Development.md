@@ -1,0 +1,1 @@
+Please check [docs/DEVELOPMENT.md](https://github.com/yafp/monoto/blob/master/docs/DEVELOPMENT.md)
