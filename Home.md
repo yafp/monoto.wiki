@@ -31,6 +31,3 @@ Welcome to the monoto wiki!
 **developing**
 * [[Development]]
 
-
-**misc**
-* Still questions? Consider checking the [[FAQ]].
