@@ -1,7 +1,6 @@
 # core functions
 * multi-user support
 * basic user profiles
-* basic statistics
 * activity logging
 * notes
     * creating notes
